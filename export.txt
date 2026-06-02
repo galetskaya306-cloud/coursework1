@@ -1,0 +1,40 @@
+============================================================
+                MUSEUM EXHIBITS
+============================================================
+
+ID: 8
+Name: Mona Lisa 
+Author: Leonardo da Vinci 
+Dating: 1503
+Material: Oil on wood
+Description: Portrait of a woman with a mysterious smile 
+Location: Hall 1, Louvre
+Date: 02.06.2026
+------------------------------------------------------------
+ID: 10
+Name: Ancient Amphora 
+Author: Unknown
+Dating: 5th century BC
+Material: Clay
+Description: Greek amphora with black figure painting 
+Location: Archaeology Hall
+Date: 01.06.2023
+------------------------------------------------------------
+ID: 11
+Name: ewredr
+Author: wert
+Dating: sdfg
+Material: asdf
+Description: asdf
+Location: sadf
+Date: sdfg
+------------------------------------------------------------
+ID: 12
+Name: mona lisa
+Author: wrert
+Dating: wert
+Material: wer
+Description: ewrwert
+Location: wert
+Date: wert
+------------------------------------------------------------
